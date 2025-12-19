@@ -1,0 +1,3 @@
+/home/au/CLionProjects/Easy3DGame/cmake-build-debug/CMakeFiles/Easy3DGame.dir
+/home/au/CLionProjects/Easy3DGame/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/au/CLionProjects/Easy3DGame/cmake-build-debug/CMakeFiles/rebuild_cache.dir

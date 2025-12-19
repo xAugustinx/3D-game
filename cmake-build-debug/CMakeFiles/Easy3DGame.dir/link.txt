@@ -1,0 +1,1 @@
+/usr/bin/gcc -g -Wl,--dependency-file=CMakeFiles/Easy3DGame.dir/link.d CMakeFiles/Easy3DGame.dir/main.c.o -o Easy3DGame  /usr/lib/libSDL2main.a /usr/lib/libSDL2-2.0.so.0.3200.60 -lm
